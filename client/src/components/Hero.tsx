@@ -27,10 +27,10 @@ export function Hero() {
           <h2 className="text-xl md:text-2xl font-light text-gray-300 mb-4 font-sans">
             Hello, Welcome
           </h2>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 font-display leading-tight">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 font-display leading-tight">
             I'm <span className="text-[#3498db]">Taher</span>
           </h1>
-          <p className="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+          <p className="text-base md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light leading-relaxed px-4">
             Architecting Logic, Designing Pixels: Crafting Seamless Digital Experiences.
           </p>
           

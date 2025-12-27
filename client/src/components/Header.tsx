@@ -67,17 +67,17 @@ export function Header() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-[#2c3e50] border-t border-white/10"
+            className="md:hidden bg-[#2c3e50] border-t border-white/10 overflow-hidden"
           >
-            <div className="px-4 py-4 space-y-4 flex flex-col">
+            <div className="px-4 py-6 space-y-2 flex flex-col items-center">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
                   href={link.to}
                   onClick={() => setIsOpen(false)}
                   className={`${
-                    location === link.to ? "text-[#3498db]" : "text-white"
-                  } hover:text-[#3498db] cursor-pointer text-lg font-medium`}
+                    location === link.to ? "text-[#3498db] bg-white/5" : "text-white"
+                  } hover:text-[#3498db] cursor-pointer text-xl font-bold py-3 px-6 rounded-xl w-full text-center transition-all active:scale-95`}
                 >
                   {link.name}
                 </Link>

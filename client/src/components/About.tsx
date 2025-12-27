@@ -18,7 +18,7 @@ export function About() {
             <div className="h-1 w-20 bg-[#3498db] mx-auto rounded-full" />
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center mb-12">
             {/* Image */}
             <motion.div
               initial={{ opacity: 0, x: -20 }}
@@ -27,11 +27,11 @@ export function About() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="flex justify-center"
             >
-              <div className="w-full max-w-sm">
+              <div className="w-full max-w-[280px] md:max-w-sm">
                 <img
                   src={profileImagePath}
                   alt="Profile"
-                  className="w-full rounded-2xl shadow-lg"
+                  className="w-full rounded-2xl shadow-lg border-4 border-white"
                   data-testid="img-profile"
                 />
               </div>
@@ -43,13 +43,14 @@ export function About() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
+              className="text-center md:text-left"
             >
-              <p className="text-lg text-gray-600 leading-relaxed mb-6">
+              <p className="text-base md:text-lg text-gray-600 leading-relaxed mb-6">
                 I'm <span className="text-[#3498db] font-semibold">Muhammed Taher Khan</span>, a passionate Computer Science Engineering student based in Sylhet, Bangladesh. 
                 My journey in technology is driven by curiosity and a relentless desire to create. 
                 I specialize in building clean, functional, and user-friendly web applications.
               </p>
-              <p className="text-lg text-gray-600 leading-relaxed mb-8">
+              <p className="text-base md:text-lg text-gray-600 leading-relaxed mb-8">
                 Whether it's solving complex algorithms or crafting pixel-perfect interfaces, 
                 I approach every challenge with enthusiasm and dedication. I am constantly learning 
                 new technologies to stay ahead in this ever-evolving field.
@@ -58,7 +59,7 @@ export function About() {
                 href="https://wa.me/+8801946325530"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block px-8 py-4 bg-[#3498db] text-white font-bold rounded-full shadow-lg shadow-[#3498db]/30 hover:shadow-xl hover:bg-[#2980b9] hover:-translate-y-1 transition-all duration-300 uppercase tracking-wider text-sm"
+                className="inline-block px-8 py-4 bg-[#3498db] text-white font-bold rounded-full shadow-lg shadow-[#3498db]/30 hover:shadow-xl hover:bg-[#2980b9] hover:-translate-y-1 transition-all duration-300 uppercase tracking-wider text-sm active:scale-95"
                 data-testid="button-whatsapp"
               >
                 Connect on WhatsApp

@@ -41,9 +41,9 @@ export function Skills() {
         </div>
 
         {isLoading ? (
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 md:gap-6">
             {[1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
-              <div key={i} className="h-40 bg-gray-200 rounded-xl animate-pulse" />
+              <div key={i} className="h-32 md:h-40 bg-gray-200 rounded-xl animate-pulse" />
             ))}
           </div>
         ) : (
@@ -52,7 +52,7 @@ export function Skills() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
-            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8"
+            className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8"
           >
             {skills?.map((skill) => {
               const Icon = getIconComponent(skill.icon);
@@ -60,13 +60,13 @@ export function Skills() {
                 <motion.div
                   key={skill.id}
                   variants={item}
-                  className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-transparent hover:border-[#3498db]/20 group flex flex-col items-center justify-center text-center h-full min-h-[220px]"
+                  className="bg-white p-6 md:p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-transparent hover:border-[#3498db]/20 group flex flex-col items-center justify-center text-center h-full min-h-[180px] md:min-h-[220px]"
                 >
-                  <div className="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center mb-6 group-hover:bg-[#3498db] transition-all duration-300">
-                    <Icon className="text-3xl text-[#3498db] group-hover:text-white transition-colors duration-300" />
+                  <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-blue-50 flex items-center justify-center mb-4 md:mb-6 group-hover:bg-[#3498db] transition-all duration-300">
+                    <Icon className="text-2xl md:text-3xl text-[#3498db] group-hover:text-white transition-colors duration-300" />
                   </div>
-                  <h3 className="text-lg font-bold text-[#2c3e50] mb-2">{skill.name}</h3>
-                  <p className="text-xs text-gray-400 uppercase tracking-[0.2em] font-bold">
+                  <h3 className="text-base md:text-lg font-bold text-[#2c3e50] mb-1 md:mb-2">{skill.name}</h3>
+                  <p className="text-[10px] md:text-xs text-gray-400 uppercase tracking-[0.2em] font-bold">
                     {skill.category}
                   </p>
                 </motion.div>

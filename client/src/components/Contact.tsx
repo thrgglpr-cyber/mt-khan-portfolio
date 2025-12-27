@@ -51,35 +51,35 @@ export function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="space-y-8"
+            className="space-y-6 md:space-y-8"
           >
-            <div className="flex items-start space-x-6">
-              <div className="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center shrink-0">
-                <Mail className="text-[#3498db]" />
+            <div className="flex items-start space-x-4 md:space-x-6">
+              <div className="w-10 h-10 md:w-12 md:h-12 bg-blue-50 rounded-full flex items-center justify-center shrink-0">
+                <Mail className="w-5 h-5 md:w-6 md:h-6 text-[#3498db]" />
               </div>
               <div>
-                <h3 className="text-xl font-bold text-[#2c3e50]">Email Me</h3>
-                <p className="text-gray-600 mt-1">taherkhan5530@gmail.com</p>
+                <h3 className="text-lg md:text-xl font-bold text-[#2c3e50]">Email Me</h3>
+                <p className="text-gray-600 mt-1 text-sm md:text-base break-all">taherkhan5530@gmail.com</p>
               </div>
             </div>
 
-            <div className="flex items-start space-x-6">
-              <div className="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center shrink-0">
-                <Phone className="text-[#3498db]" />
+            <div className="flex items-start space-x-4 md:space-x-6">
+              <div className="w-10 h-10 md:w-12 md:h-12 bg-blue-50 rounded-full flex items-center justify-center shrink-0">
+                <Phone className="w-5 h-5 md:w-6 md:h-6 text-[#3498db]" />
               </div>
               <div>
-                <h3 className="text-xl font-bold text-[#2c3e50]">Call Me</h3>
-                <p className="text-gray-600 mt-1">+880 1946-325530</p>
+                <h3 className="text-lg md:text-xl font-bold text-[#2c3e50]">Call Me</h3>
+                <p className="text-gray-600 mt-1 text-sm md:text-base">+880 1946-325530</p>
               </div>
             </div>
 
-            <div className="flex items-start space-x-6">
-              <div className="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center shrink-0">
-                <MapPin className="text-[#3498db]" />
+            <div className="flex items-start space-x-4 md:space-x-6">
+              <div className="w-10 h-10 md:w-12 md:h-12 bg-blue-50 rounded-full flex items-center justify-center shrink-0">
+                <MapPin className="w-5 h-5 md:w-6 md:h-6 text-[#3498db]" />
               </div>
               <div>
-                <h3 className="text-xl font-bold text-[#2c3e50]">Location</h3>
-                <p className="text-gray-600 mt-1">Sylhet, Bangladesh</p>
+                <h3 className="text-lg md:text-xl font-bold text-[#2c3e50]">Location</h3>
+                <p className="text-gray-600 mt-1 text-sm md:text-base">Sylhet, Bangladesh</p>
               </div>
             </div>
 
@@ -105,7 +105,7 @@ export function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="bg-[#f8f9fa] p-8 rounded-2xl border border-gray-100 shadow-sm"
+            className="bg-[#f8f9fa] p-6 md:p-8 rounded-2xl border border-gray-100 shadow-sm mt-8 lg:mt-0"
           >
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
